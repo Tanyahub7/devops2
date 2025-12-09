@@ -1,0 +1,23 @@
+[
+    {
+        "url": "https://www.google.com",
+        "status": "UP",
+        "code": 200,
+        "time_ms": 592.47,
+        "error": ""
+    },
+    {
+        "url": "https://www.github.com",
+        "status": "UP",
+        "code": 200,
+        "time_ms": 857.79,
+        "error": ""
+    },
+    {
+        "url": "https://httpstat.us/404",
+        "status": "DOWN",
+        "code": 0,
+        "time_ms": 766.42,
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+]
